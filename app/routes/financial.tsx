@@ -810,6 +810,9 @@ export default function Financial() {
                       case 'safety': safetyForm.openModal(); break;
                       case 'advisors': advisorForm.openModal(); break;
                       case 'taxes': taxForm.openModal(); break;
+                      case 'residual': residualForm.openModal(); break;
+                      case 'crypto': cryptoForm.openModal(); break;
+                      case 'taxes': taxForm.openModal(); break;
                     }
                   }}
                   className="w-full flex items-center gap-3 px-4 py-3 text-left border border-gray-200 rounded-lg hover:bg-gray-50 transition-colors"
